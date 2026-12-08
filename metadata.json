@@ -1,0 +1,8 @@
+{
+  "name": "KeyDeck — Android PC Keyboard",
+  "description": "A full-featured PC keyboard for Android with F1-F12, sticky Ctrl/Alt/Super modifiers, Numpad, trackpad cursor control, macros, clipboard history, and Kotlin IME export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
